@@ -116,7 +116,7 @@ Pricing and specs are on the Sabr site.
 | **Pulse** | Agent orchestration platform: a cloud hub and runners that put named AI agents to work on lead gen, CRM and outreach |
 | **BookFade** | Booking and business platform for barbershops and service businesses. Payments, loyalty, custom domains |
 | **LeadSlicer** | B2B lead generation and outreach automation |
-| **Sazlo** | Realtime community platform. A joint venture of Vaylo Studios and AEDELRIC Studios |
+| **Sazlo** | Realtime community platform: spaces, rooms, voice and presence |
 | **CalPal** | Shared calendar with AI screenshot event scanning |
 | **Vaylo Intel** | Market intelligence |
 | **Vaylo Music** | Music streaming platform with a native iOS app |
@@ -186,7 +186,7 @@ MotoRev 1.0 launched on iOS on October 17, 2025. MotoRev 2.0 is rolling out now:
     +-- Pulse                  Agent orchestration
     +-- BookFade               Booking platform
     +-- LeadSlicer             Lead gen SaaS
-    +-- Sazlo                  Community platform (JV with AEDELRIC Studios)
+    +-- Sazlo                  Community platform
     +-- CalPal                 Shared calendar
     +-- Vaylo Intel            Market intelligence
     +-- Vaylo Music            Streaming platform
